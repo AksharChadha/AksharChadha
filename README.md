@@ -3,6 +3,9 @@
 # Git and VS Code Assignment
 
 This repository was created for my Git and VS Code setup assignment.
+
+This line was added for my Git and VS Code assignment to demonstrate cloning, editing, staging, committing, and pushing changes using Visual Studio Code.
+
 <!--
 **AksharChadha/AksharChadha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
