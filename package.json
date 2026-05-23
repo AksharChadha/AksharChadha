@@ -1,0 +1,24 @@
+{
+  "name": "aksharchadha",
+  "version": "1.0.0",
+  "description": "This repository was created for my Git and VS Code setup assignment.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AksharChadha/AksharChadha.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AksharChadha/AksharChadha/issues"
+  },
+  "homepage": "https://github.com/AksharChadha/AksharChadha#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
